@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Cricket Arena — Stage 1</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <main id="game">
+    <div id="hud">
+      <div class="brand">CRICKET <span>ARENA</span></div>
+      <div class="score"><strong>0/0</strong><small>0.0 OVERS</small></div>
+      <div class="stage">STAGE 1 · STADIUM PREVIEW</div>
+    </div>
+    <div id="message">3D stadium loaded · Stage 1 environment preview</div>
+    <div id="controls">
+      <button id="cameraBtn" type="button">CHANGE CAMERA</button>
+      <button id="fullscreenBtn" type="button">FULLSCREEN</button>
+    </div>
+    <div id="loading">Building cricket stadium…</div>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
